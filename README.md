@@ -33,7 +33,7 @@ Computer Science undergraduate from Indonesia. I work on computer vision and lan
 
 I also shoot photos, work on audio, and build mobile apps.
 
-Open to internships and collaborations in Edge AI / MLOps: [email me](mailto:huftrash@gmail.com).
+Open to internships and collaborations in Edge AI / MLOps: [📧](mailto:huftrash@gmail.com).
 
 <!--
   Two details worth adding once you want them public, since a recruiter filters on both:
