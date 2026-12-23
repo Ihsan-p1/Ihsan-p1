@@ -35,7 +35,7 @@
         font-size="19" letter-spacing="4.2">COMPUTER VISION · NLP · EDGE AI</text>
 
   <text x="86" y="214" fill="#94A3B8" font-family="'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif"
-        font-size="15" letter-spacing="0.4">engineering hardware-software systems, then deploying them</text>
+        font-size="15" letter-spacing="0.4">models that run on a laptop, tested against simple baselines</text>
 
   <!-- edge/circuit motif -->
   <g stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1.6" fill="none" stroke-linecap="round">
