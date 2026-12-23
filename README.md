@@ -109,7 +109,7 @@ A chatbot over English-language news about the 2024 Indonesian election. It runs
 
 **Estimates a pothole's size and repair cost from one photo.**
 
-YOLOv8-Seg outlines the hole, and an object of known size in the frame turns pixels into centimetres. The next version drops the depth estimate, which turned out to be unreliable.
+YOLOv8-Seg outlines the hole, and an object of known size in the frame turns pixels into centimetres. On 24 holes the area is off by a median 13%, against outlines drawn by hand. It still misses many holes: 22 of 48 in its own test photos.
 
 ![Python](https://img.shields.io/badge/Python-0A0E1F?style=flat-square&logo=python&logoColor=4ECDC4)
 ![OpenCV](https://img.shields.io/badge/OpenCV-0A0E1F?style=flat-square&logo=opencv&logoColor=4ECDC4)
